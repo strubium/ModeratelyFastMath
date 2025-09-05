@@ -37,6 +37,11 @@ public class ModeratelyFastMath  {
     }
 
     /**
+     * Dummy method, triggers static block if it did not run yet.
+     */
+    public static void init() {}
+
+    /**
      * Returns fast approximation of sin(x) with interpolation.
      * @param radians input angle in radians
      * @return sine approximation
